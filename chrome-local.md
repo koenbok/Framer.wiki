@@ -89,3 +89,8 @@ Example with lighttpd, which is a very lightweight general purpose webserver (on
  3. In the conf file, change the server.document-root with the directory you want to serve
  4. Start it with ``lighttpd -f lighttpd.conf``
  5. Navigate to http://localhost:3000/ and it will serve static files from the directory you chose.
+
+
+***
+
+This content was shamelessly copied from the fantastic [Three.js](https://github.com/mrdoob/three.js/wiki/How-to-run-things-locally) project.
