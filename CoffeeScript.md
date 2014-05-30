@@ -8,7 +8,9 @@ A variable is a way to store something under a name. It's pretty simple:
 myVariable = 1
 ```
 
-From this point on the variable myVariable contains 1. You can change this at any point just by assigning a new value. If you ask the value of a variable before it has one (defined) it returns a special value 'undefined'.
+From this point on the variable myVariable contains 1. You can change this at any point just by assigning a new value. 
+
+If you ask the value of a variable before it has one (defined) it returns a special value 'undefined'. If you get an error with undefined there is a big chance you are trying to use a variable that doesn't exist.
 
 ```
 myUnexistingVariable # Returns 'undefined'
