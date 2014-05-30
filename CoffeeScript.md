@@ -157,10 +157,24 @@ myCalculatedNumber = myFunction(42)
 myCalculatedNumber # Output: 84
 ```
 
+#### Comparators
 
-#### Comparators (or logical operators)
+Comparators compare things. The most common are equality and greater/smaller than.
+```
+4 is 4 # Output: true
+4 isnt 4 # Output: false
+4 < 5 # Output true
+4 > 5 # Output false
+```
+
+You can combine multiple comparators with `and` and `or`.
+```
+4 is 4 and 5 < 4 # Output false
+4 is 4 or 5 < 4 # Output true
+```
+
+#### Conditionals
 
 #### Loops
 
 #### More resources
-
