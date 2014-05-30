@@ -122,7 +122,11 @@ myObjectB["platform"] # Output: undefined
 
 #### Part 2: Functions
 
-Functions are bits of code that you can execute. It's pretty much the same thing as a function in mathematics. They take input and generate output. The part in between is just a description how to get from one to the other. When you 'run' a function for a specific set of inputs, programmers say you 'call' the function, and the input(s) are 'arguments'. Let's start with a simple example:
+Functions are bits of code that you can execute. It's pretty much the same thing as a function in mathematics. They take input and generate output. The part in between is just a description how to get from one to the other. When you 'run' a function for a specific set of inputs, programmers say you 'call' the function, and the input(s) are 'arguments'.
+
+Some examples of what you use functions for are:
+- Describe to do something, but use it later (when it gets called)
+- Wrap something you do multiple multiple times in a function so you can re-use it easily
 
 This is how you define a function (note it follows the standard way of defining variables)
 ```
@@ -141,8 +145,6 @@ You can assign the output of a function directly to a new variable
 myCalculatedNumber = myFunction(42)
 myCalculatedNumber # Output: 84
 ```
-Some examples of what you use functions for are:
-- Describe to do something, but use it later (when it gets called)
-- Wrap something you do multiple multiple times in a function so you can re-use it easily
+
 
 #### Part 3: Comparators (or logical operators)
