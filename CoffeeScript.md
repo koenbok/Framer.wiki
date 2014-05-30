@@ -4,7 +4,7 @@ This should help you to learn the basics in an afternoon. Or use it as a cheat s
 
 #### Comments
 
-Comments is text that gets ignored on executing the code. You use them to explain what happens in the code around it if it's not self evident from the code. Comments are prefixed with `#`.
+Comments is text that is not code. You use them to explain what happens in the code around it if it's not self evident from the code. Comments are prefixed with `#`.
 
 ```
 # I am a comment
