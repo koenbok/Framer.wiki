@@ -37,7 +37,7 @@ myNumberC = -223894
 ```
 You can calculate with numbers like this (operators)
 ```
-myNumberA + myNumberB # Output: 66.0
+myNumberA + myNumberB # Output: 56.0
 myNumberA / myNumberB # Divide
 myNumberA * myNumberB # Product
 myNumberA ** myNumberB # Power
