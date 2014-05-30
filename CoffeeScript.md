@@ -175,6 +175,24 @@ You can combine multiple comparators with `and` and `or`.
 
 #### Conditionals
 
+Conditionals define your logic. You use them together with comparators to make decisions. They are all based around the `if`, `else if` and `else` keywords.
+
+```
+if age > 21
+  console.log "Over 21!"
+```
+
+A little more complicated example that checks for multiple things
+
+```
+if age < 21
+  console.log "Young"
+else if age < 65
+  console.log "Adult"
+else
+  console.log "Senior"
+```
+
 #### Loops
 
 #### More resources
