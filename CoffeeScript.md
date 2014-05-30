@@ -1,6 +1,7 @@
 ### Learn CoffeeScript in an afternoon. Or use it as a cheat sheet.
 
-#### Part 1: Variables
+#### Comments
+#### Variables
 
 A variable is a way to store something under a name. It's pretty simple:
 
@@ -19,7 +20,7 @@ myUnexistingVariable # Returns 'undefined'
 Variables can store different types of data, see below.
 
 
-#### Part 2: Data types
+#### Data types
 
 This is a **_boolean_**. A boolean can only have two values: false or true.
 
@@ -120,7 +121,7 @@ delete myObjectB["platform"]
 myObjectB["platform"] # Output: undefined
 ```
 
-#### Part 3: Functions
+#### Functions
 
 Functions are bits of code that you can execute. It's pretty much the same thing as a function in mathematics. They take input and generate output. The part in between is just a description how to get from one to the other. When you 'run' a function for a specific set of inputs, programmers say you 'call' the function, and the input(s) are 'arguments'.
 
@@ -147,4 +148,6 @@ myCalculatedNumber # Output: 84
 ```
 
 
-#### Part 4: Comparators (or logical operators)
+#### Comparators (or logical operators)
+
+#### Loops
