@@ -26,6 +26,8 @@ myBoolA = true
 myBoolB = false
 ```
 
+***
+
 This is a **_number_**. Numbers can be small, big, rounded, positive or negative.
 
 ```
@@ -41,6 +43,8 @@ myNumberA * myNumberB # Product
 myNumberA ** myNumberB # Power
 ```
 
+***
+
 This is a **_string_**. A string is a set of characters like words or complete sentences.
 myStringA = "Hello there"
 
@@ -54,6 +58,8 @@ But strings can also hold complex values you cannot describe in pure numbers
 myStringC = "rgba(255,0,0,0.1)"
 myStringD = "1px solid #FFFFFF"
 ```
+
+***
 
 This is an **_array_**. Arrays contain an ordered set of values. The values can be any type. They can even be nested (array with arrays).
 
@@ -76,6 +82,8 @@ Or grab a range from the array
 ```
 myListB[0..2] # Output: [1, 2, 3]
 ```
+
+***
 
 This is an **_object_**. Objects are a bit like lists, but instead of by number, you can access them by a string (word). Much like a dictionary from a phone book (look up a person by last name). We call the 'lookup string' a key.
 
