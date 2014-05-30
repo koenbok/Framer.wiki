@@ -120,7 +120,7 @@ delete myObjectB["platform"]
 myObjectB["platform"] # Output: undefined
 ```
 
-#### Part 2: Functions
+#### Part 3: Functions
 
 Functions are bits of code that you can execute. It's pretty much the same thing as a function in mathematics. They take input and generate output. The part in between is just a description how to get from one to the other. When you 'run' a function for a specific set of inputs, programmers say you 'call' the function, and the input(s) are 'arguments'.
 
@@ -147,4 +147,4 @@ myCalculatedNumber # Output: 84
 ```
 
 
-#### Part 3: Comparators (or logical operators)
+#### Part 4: Comparators (or logical operators)
