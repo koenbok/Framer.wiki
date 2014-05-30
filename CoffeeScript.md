@@ -1,6 +1,16 @@
-### Learn CoffeeScript in an afternoon. Or use it as a cheat sheet.
+### Learn CoffeeScript
+
+This should help you to learn the basics in an afternoon. Or use it as a cheat sheet.
 
 #### Comments
+
+Comments is text that gets ignored on executing the code. You use them to explain what happens in the code around it if it's not self evident from the code. Comments are prefixed with `#`.
+
+```
+# I am a comment
+5 + 6 # I am a comment too
+```
+
 #### Variables
 
 A variable is a way to store something under a name. It's pretty simple:
@@ -151,3 +161,6 @@ myCalculatedNumber # Output: 84
 #### Comparators (or logical operators)
 
 #### Loops
+
+#### More resources
+
