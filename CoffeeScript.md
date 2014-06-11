@@ -10,6 +10,15 @@ CoffeeScript is worth learning because:
 
 ***
 
+#### Printing Output
+
+Whenever you want to display a value to inspect you can print it to the log like
+
+```coffee
+console.log "Hello" # Output: Hello
+console.log "Hello", "World" # Output: Hello World
+```
+
 #### Tabs
 
 CoffeeScript uses "significant whitespace". That means that tabs are used to define the structure of the language, instead of `{` and `}` like in Javascript. So if your tabs are not correct, your script will fail.
@@ -20,14 +29,6 @@ if 1 + 1 == 2
 
 if 1 + 1 == 2
 console.log "hello" # This will fail (missing tab)
-```
-
-#### Printing Output
-
-Whenever you want to display a value to inspect you can print it by calling
-
-```coffee
-console.log "Hello" # Output: Hello
 ```
 
 #### Comments
