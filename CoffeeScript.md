@@ -82,7 +82,7 @@ myListB = [1, "test", 22, [1, 2, 3]] # Mixed
 ```
 
 You can access any item in an array by it's number (it's called an index) which starts at 0
-```
+```coffee
 myListA[0] # Output: 1
 myListA[4] # Output: 5
 ```
