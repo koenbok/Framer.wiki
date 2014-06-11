@@ -22,6 +22,14 @@ if 1 + 1 == 2
 console.log "hello" # This will fail (missing tab)
 ```
 
+#### Printing Output
+
+Whenever you want to display a value to inspect you can print it by calling
+
+```coffee
+console.log "Hello" # Output: Hello
+```
+
 #### Comments
 
 Comments is text that is not code. You use them to explain what happens in the code around it if it's not self evident from the code. Comments are prefixed with `#`.
