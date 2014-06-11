@@ -240,3 +240,5 @@ If you made it this far you should know enough to start playing around. Some goo
 
 - [The official CoffeeScript Site](http://coffeescript.org/)
 - [The Little Book on CoffeeScript](http://arcturo.github.io/library/coffeescript)
+- [Code School CoffeeScript Course](http://coffeescript.codeschool.com/) (Paid)
+
