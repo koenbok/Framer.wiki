@@ -8,6 +8,8 @@ CoffeeScript is worth learning because:
 - It helps you avoid the bad parts of Javascript
 - It helps you works quicker with smart shortcuts
 
+***
+
 #### Tabs
 
 CoffeeScript uses "significant whitespace". That means that tabs are used to define the structure of the language, instead of `{` and `}` like in Javascript. So if your tabs are not correct, your script will fail.
