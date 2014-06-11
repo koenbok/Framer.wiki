@@ -246,6 +246,7 @@ for key, value of myObject
 
 If you made it this far you should know enough to start playing around. Some good next steps would be:
 
+- [Convert any Javascript to CoffeeScript](http://js2coffee.org)
 - [The official CoffeeScript Site](http://coffeescript.org/)
 - [The Little Book on CoffeeScript](http://arcturo.github.io/library/coffeescript)
 - [Code School CoffeeScript Course](http://coffeescript.codeschool.com/) (Paid)
