@@ -237,6 +237,11 @@ for key, value of myObject
 # Output: name=Koen, city=Amsterdam, age=31
 ```
 
+#### Common Errors
+
+- **SyntaxError ... unexpected ...**: the interpreter encountered code that it doesn't know what to do with. You likely made a typo.
+- **ReferenceError ... Can't find variable: ...**: you are using a variable that the interpreter doesn't know about. You likely forgot to declare it (at the right time).
+
 #### More resources
 
 If you made it this far you should know enough to start playing around. Some good next steps would be:
@@ -244,4 +249,3 @@ If you made it this far you should know enough to start playing around. Some goo
 - [The official CoffeeScript Site](http://coffeescript.org/)
 - [The Little Book on CoffeeScript](http://arcturo.github.io/library/coffeescript)
 - [Code School CoffeeScript Course](http://coffeescript.codeschool.com/) (Paid)
-
