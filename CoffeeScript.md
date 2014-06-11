@@ -207,4 +207,36 @@ else
 
 #### Loops
 
+Loops are used to iterate over collections, as in do something for each item. Collections can be an _Array_ or _Object_. They use the `for` keyword.
+
+To loop over an Array you can do this:
+
+```coffee
+myArray = [1, 2, 3, 4, 5]
+
+for number in myArray
+  number + 1
+
+# Output: 2, 3, 4, 5, 6
+```
+
+An Object has a key and value (for example name=Koen) and you'll likely want to use both in your loop. For that, you can use `of` instead of `in` when you loop:
+
+```coffee
+myObject =
+  name: "Koen"
+  city: "Amsterdam"
+  age: 31
+
+for key, value of myObject
+  key, "=", value
+
+# Output: name=Koen, city=Amsterdam, age=31
+```
+
 #### More resources
+
+If you made it this far you should know enough to start playing around. Some good next steps would be:
+
+- [The official CoffeeScript Site](http://coffeescript.org/)
+- [The Little Book on CoffeeScript](http://arcturo.github.io/library/coffeescript)
