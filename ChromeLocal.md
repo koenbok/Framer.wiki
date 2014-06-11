@@ -27,6 +27,12 @@ Close all running chrome instances first. Then start Chrome executable with a co
 chrome --allow-file-access-from-files
 ```
 
+On the Mac, make sure Chrome is closed and run this from your terminal:
+
+```
+open -a "Google Chrome" --args --allow-file-access-from-files
+```
+
 On Windows, the easiest is probably to create a special shortcut which has added flag (right-click on shortcut -> properties -> target).
 
 #### Firefox
