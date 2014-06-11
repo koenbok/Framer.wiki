@@ -2,6 +2,12 @@
 
 This should help you to learn the basics in an afternoon. Or use it as a cheat sheet.
 
+CoffeeScript is worth learning because:
+
+- It has a cleaner and more readable syntax, so it's easier to learn
+- It helps you avoid the bad parts of Javascript
+- It helps you works quicker with smart shortcuts
+
 #### Tabs
 
 CoffeeScript uses "significant whitespace". That means that tabs are used to define the structure of the language, instead of `{` and `}` like in Javascript. So if your tabs are not correct, your script will fail.
