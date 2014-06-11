@@ -15,11 +15,11 @@ CoffeeScript is worth learning because:
 CoffeeScript uses "significant whitespace". That means that tabs are used to define the structure of the language, instead of `{` and `}` like in Javascript. So if your tabs are not correct, your script will fail.
 
 ```coffee
-person =
-  name: "Koen" # This will work
+if 1 + 1 == 2
+  console.log "hello" # This will work
 
-person =
-name: "Koen" # This will fail (missing tab)
+if 1 + 1 == 2
+console.log "hello" # This will fail (missing tab)
 ```
 
 #### Comments
