@@ -2,6 +2,10 @@
 
 This should help you to learn the basics in an afternoon. Or use it as a cheat sheet.
 
+#### Language
+
+CoffeeScript uses "significant whitespace". That means that tabs are used to define the structure of the language, instead of `{` and `}` like in Javascript. So if your tabs are not correct, your script will fail.
+
 #### Comments
 
 Comments is text that is not code. You use them to explain what happens in the code around it if it's not self evident from the code. Comments are prefixed with `#`.
