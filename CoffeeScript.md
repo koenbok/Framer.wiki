@@ -133,7 +133,7 @@ myListB[0..2] # Output: [1, 2, 3]
 This is an **_object_**. Objects are a bit like lists, but instead of by number, you can access them by a string (word). Much like a dictionary from a phone book (look up a person by last name). We call the 'lookup string' a key.
 
 ```coffee
-myObjectA = {name: "Framer", age:12}
+myObjectA = {name:"Framer", age:12}
 ```
 
 You can also write objects like this, it's the exact same thing as above:
