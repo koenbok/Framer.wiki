@@ -2,9 +2,17 @@
 
 This should help you to learn the basics in an afternoon. Or use it as a cheat sheet.
 
-#### Language
+#### Tabs
 
 CoffeeScript uses "significant whitespace". That means that tabs are used to define the structure of the language, instead of `{` and `}` like in Javascript. So if your tabs are not correct, your script will fail.
+
+```coffee
+person =
+  name: "Koen" # This will work
+
+person =
+name: "Koen" # This will fail (missing tab)
+```
 
 #### Comments
 
