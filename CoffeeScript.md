@@ -6,7 +6,7 @@ This should help you to learn the basics in an afternoon. Or use it as a cheat s
 
 Comments is text that is not code. You use them to explain what happens in the code around it if it's not self evident from the code. Comments are prefixed with `#`.
 
-```
+```coffee
 # I am a comment
 5 + 6 # I am a comment too
 ```
@@ -15,7 +15,7 @@ Comments is text that is not code. You use them to explain what happens in the c
 
 A variable is a way to store something under a name. It's pretty simple:
 
-```
+```coffee
 myVariable = 1
 ```
 
@@ -23,7 +23,7 @@ From this point on the variable myVariable contains 1. You can change this at an
 
 If you ask the value of a variable before it has one (defined) it returns a special value 'undefined'. If you get an error with undefined there is a big chance you are trying to use a variable that doesn't exist.
 
-```
+```coffee
 myUnexistingVariable # Returns 'undefined'
 ```
 
@@ -34,7 +34,7 @@ Variables can store different types of data, see below.
 
 This is a **_boolean_**. A boolean can only have two values: false or true.
 
-```
+```coffee
 myBoolA = true
 myBoolB = false
 ```
@@ -43,13 +43,13 @@ myBoolB = false
 
 This is a **_number_**. Numbers can be small, big, rounded, positive or negative.
 
-```
+```coffee
 myNumberA = 1
 myNumberB = 55.0
 myNumberC = -223894
 ```
 You can calculate with numbers like this (operators)
-```
+```coffee
 myNumberA + myNumberB # Output: 56.0
 myNumberA / myNumberB # Divide
 myNumberA * myNumberB # Product
@@ -62,12 +62,12 @@ This is a **_string_**. A string is a set of characters like words or complete s
 myStringA = "Hello there"
 
 You can combine strings like this:
-```
+```coffee
 myStringB = "#{myStringA}, I am the dude" # Output: "Hello there, I am the dude"
 ```
 
 But strings can also hold complex values you cannot describe in pure numbers
-```
+```coffee
 myStringC = "rgba(255,0,0,0.1)"
 myStringD = "1px solid #FFFFFF"
 ```
@@ -76,7 +76,7 @@ myStringD = "1px solid #FFFFFF"
 
 This is an **_array_**. Arrays contain an ordered set of values. The values can be any type. They can even be nested (array with arrays).
 
-```
+```coffee
 myListA = [1, 2, 3, 4, 5] # Just numbers
 myListB = [1, "test", 22, [1, 2, 3]] # Mixed
 ```
@@ -88,11 +88,11 @@ myListA[4] # Output: 5
 ```
 
 You can also count the items in an array
-```
+```coffee
 myListB.length # Output: 4
 ```
 Or grab a range from the array
-```
+```coffee
 myListB[0..2] # Output: [1, 2, 3]
 ```
 
@@ -100,33 +100,33 @@ myListB[0..2] # Output: [1, 2, 3]
 
 This is an **_object_**. Objects are a bit like lists, but instead of by number, you can access them by a string (word). Much like a dictionary from a phone book (look up a person by last name). We call the 'lookup string' a key.
 
-```
+```coffee
 myObjectA = {name: "Framer", age:12}
 ```
 
 You can also write objects like this, it's the exact same thing as above:
-```
+```coffee
 myObjectB =
 	name: "Framer"
 	age: 12
 ```	
 To find a value in an object you use the key
-```
+```coffee
 myObjectB["name"] # Output: "Framer"
 ```
 
 If you use a key that does not exist, you get the special undefined value
-```
+```coffee
 myObjectB["skdjslkdj"] # Output: undefined
 ```
 	
 Once you have made an object, you can add more stuff in it like this:
-```
+```coffee
 myObjectB["platform"] = "Mac"
 ```
 
 Or remove something like this:
-```
+```coffee
 delete myObjectB["platform"]
 myObjectB["platform"] # Output: undefined
 ```
@@ -140,19 +140,19 @@ Some examples of what you use functions for are:
 - Wrap something you do multiple multiple times in a function so you can re-use it easily
 
 This is how you define a function (note it follows the standard way of defining variables)
-```
+```coffee
 myFunction = (input) ->
 	output = input * 2
 	return output
 ```
 
 To now use (call) the function with the number 42 (argument) you do this:
-```
+```coffee
 myFunction(42) # Output: 84
 ```
 
 You can assign the output of a function directly to a new variable
-```
+```coffee
 myCalculatedNumber = myFunction(42)
 myCalculatedNumber # Output: 84
 ```
@@ -160,7 +160,7 @@ myCalculatedNumber # Output: 84
 #### Comparators
 
 Comparators compare things. The most common are equality and greater/smaller than.
-```
+```coffee
 4 is 4 # Output: true
 4 isnt 4 # Output: false
 4 < 5 # Output true
@@ -168,7 +168,7 @@ Comparators compare things. The most common are equality and greater/smaller tha
 ```
 
 You can combine multiple comparators with `and` and `or`.
-```
+```coffee
 4 is 4 and 5 < 4 # Output false
 4 is 4 or 5 < 4 # Output true
 ```
@@ -177,14 +177,14 @@ You can combine multiple comparators with `and` and `or`.
 
 Conditionals define your logic. You use them together with comparators to make decisions. They are all based around the `if`, `else if` and `else` keywords.
 
-```
+```coffee
 if age > 21
   console.log "Over 21!"
 ```
 
 A little more complicated example that checks for multiple things
 
-```
+```coffee
 if age < 21
   console.log "Young"
 else if age < 65
