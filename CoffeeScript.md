@@ -50,7 +50,7 @@ myVariable = 1
 
 From this point on the variable myVariable contains 1. You can change this at any point just by assigning a new value. 
 
-If you ask the value of a variable before it has one (defined) it returns a special value 'undefined'. If you get an error with undefined there is a big chance you are trying to use a variable that doesn't exist.
+If you ask the value of a variable before it has one (defined) it returns a special value 'undefined'. If you get an error with undefined there is a big chance you are trying to use a variable that doesn't exist (yet).
 
 ```coffee
 myUnexistingVariable # Returns 'undefined'
