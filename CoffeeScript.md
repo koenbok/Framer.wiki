@@ -71,7 +71,10 @@ myNumberA ** myNumberB # Power
 ***
 
 This is a **_string_**. A string is a set of characters like words or complete sentences.
+
+```coffee
 myStringA = "Hello there"
+```
 
 You can combine strings like this:
 ```coffee
