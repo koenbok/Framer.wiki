@@ -98,3 +98,9 @@ It would be great to have a smart autocomplete for CoffeeScript. The first step 
 #### Preload script
 
 A script that preloads all required assets for a project before showing it. Ideally it would have some status while downloading.
+
+***
+
+#### Annotation space
+
+It would be very helpful to have a dedicated area _outside_ the device frames in framer studio, where we can add time based text annotations so that people checking out the prototype can follow along (and know what to click) without the author having to tell them manually. This will greatly help the way in which we share prototypes with stakeholders, and explain design decisions we took.
