@@ -1,3 +1,15 @@
+### Layers vs Components
+
+The new scrollview implementation poses a question that we have been able to avoid for some time: what is a layer and what is a view. The reason is that when you create a custom scrollview you need at least two layers; one masking layer for the viewport and one with the content that you drag around. Other components like a tableview may consist of many more layers than two.
+
+In terms of naming, iOS uses Layers vs. Views. I think this is confusing because the word views does not imply that it's built out of multiple layers. To make matters worse layers were called views up until Framer 3.
+
+So I propose to use the word Component, as in ScrollComponent, GridComponent, TableComponent etc. I like the word because it implies that you can re-use it, build it yourself, consists of multiple building blocks (layers). It also helps that it seems other interface toolkits like React and Polymer are settling on the same definition.
+
+A Layer is the fundamental drawing unit. A Component is a re-usable set of layers that are configured for a specific task. 
+
+On a somewhat higher level there is always the question with Framer how much inner workings you expose when people need to get things done. There is an obvious advantage to getting users to understand what a scroll component actually is. It will make them better designers, realize that they can build these themselves and make tweaking them really obvious. But if you just need scrolling for a prototype now, then you need to be able to throw in a scroll component and it should just work.
+
 #### Draggable
 - container `<frame>`
 - horizontal `<bool>`
