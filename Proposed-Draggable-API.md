@@ -23,7 +23,7 @@ On a somewhat higher level there is always the question with Framer how much inn
 - velocity `<number:readonly>`
 - speedX `<number>`
 - speedY `<number>`
-- updatePosition: `<function({x:n, y:n})>`
+- updatePosition: `<function({x:n, y:n})>` (to override the actual setting with whatever)
 - directionalLock: `<bool>`
 - directionalLockTreshold: `<{x:n, y:n}>`
 
@@ -41,8 +41,20 @@ On a somewhat higher level there is always the question with Framer how much inn
 
 
 ScrollComponent
-	content <Layer>
-	...
+- content `<Layer>`
+- contentOffset `<{x:n, y:n}>`
+- contentSize `<{width:n, height:n}>`
+- contentInset `<{top:n, right:n, bottom:n, left:n}>`
+- scrollFrame `<{x:n, y:n, width:n, height:n}>`
+- scrollHorizontal `<bool>`
+- scrollVertical `<bool>`
+- delaysContentTouches `<bool>`
+- loadPreset(<"ios"|"android">)
+- scrollFrameForContentLayer(`<x:n, y:n>`) `<{x:n, y:n, width:n, height:n}>`
+- closestContentLayer(`<x:n, y:n>`) `<Layer>`
+
+Todo: add 
+
 
 PagingComponent
 	content <Layer>
