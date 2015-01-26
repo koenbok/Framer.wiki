@@ -20,7 +20,7 @@ On a somewhat higher level there is always the question with Framer how much inn
 - deceleratingOptions `<{friction:n, tolerance:n}>`
 - bounces `<bool>`
 - bouncesOptions `<{friction:n, tension:n, tolerance:n}>`
-- velocity `<number:readonly>`
+- velocity `<x:n, y:n>` (readonly)
 - speedX `<number>`
 - speedY `<number>`
 - updatePosition(`<{x:n, y:n}>`) (to override the actual setting with whatever)
