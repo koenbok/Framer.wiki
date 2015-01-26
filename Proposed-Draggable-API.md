@@ -13,7 +13,7 @@ On a somewhat higher level there is always the question with Framer how much inn
 ***
 
 #### Draggable
-- container `<frame>`
+- container `<frame>` (the old maxDragFrame)
 - horizontal `<bool>`
 - vertical `<bool>`
 - decelerating `<bool>`
