@@ -23,8 +23,8 @@ On a somewhat higher level there is always the question with Framer how much inn
 - velocity `<number:readonly>`
 - speedX `<number>`
 - speedY `<number>`
-- updatePosition: `<function({x:n, y:n})>` (to override the actual setting with whatever)
-- directionalLock: `<bool>`
+- updatePosition(`<{x:n, y:n}>`) (to override the actual setting with whatever)
+- directionalLock `<bool>`
 - directionalLockTreshold: `<{x:n, y:n}>`
 
 #### Draggable Events:
@@ -40,7 +40,7 @@ On a somewhat higher level there is always the question with Framer how much inn
 - DidStartDirectionalLock `(event, layer, {x:bool, y:bool})`
 
 
-ScrollComponent
+#### ScrollComponent
 - content `<Layer>`
 - contentOffset `<{x:n, y:n}>`
 - contentSize `<{width:n, height:n}>`
@@ -53,13 +53,23 @@ ScrollComponent
 - scrollFrameForContentLayer(`<x:n, y:n>`) `<{x:n, y:n, width:n, height:n}>`
 - closestContentLayer(`<x:n, y:n>`) `<Layer>`
 
-Todo: add 
+#### ScrollComponent Events
 
+- (all of the draggable events)
+- ScrollStart -> DragStart
+- ScrollWillMove -> DragWillMove
+- ScrollDidMove -> DragDidMove
+- scroll -> DragMove (html compat)
+- ScrollEnd -> DragEnd
 
-PagingComponent
-	content <Layer>
-	...
+#### PagingComponent (extends ScrollComponent)
+- pagingOptions `<{friction:n, tension:n, tolerance:n}>`
+- pageToContentLayer() <Layer> (to override which layer to page to, by default closestContentLayer)
 
+#### PagingComponent Events
+
+- PagingDidStart `(event, PagingComponent, contentLayer)`
+- PagingDidEnd `(event, PagingComponent, contentLayer)`
 
 # Use Cases
 
