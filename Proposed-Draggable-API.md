@@ -10,6 +10,8 @@ A Layer is the fundamental drawing unit. A Component is a re-usable set of layer
 
 On a somewhat higher level there is always the question with Framer how much inner workings you expose when people need to get things done. There is an obvious advantage to getting users to understand what a scroll component actually is. It will make them better designers, realize that they can build these themselves and make tweaking them really obvious. But if you just need scrolling for a prototype now, then you need to be able to throw in a scroll component and it should just work.
 
+***
+
 #### Draggable
 - container `<frame>`
 - horizontal `<bool>`
