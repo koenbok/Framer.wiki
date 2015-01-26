@@ -71,8 +71,8 @@ On a somewhat higher level there is always the question with Framer how much inn
 - PagingDidStart `(event, PagingComponent, contentLayer)`
 - PagingDidEnd `(event, PagingComponent, contentLayer)`
 
-# Use Cases
+### Use Cases
 
-- Click and DragStart get messed up
-- [Another de]
+- Click and DragStart get messed up. We will handle this with `delaysContentTouches`.
+- [Another case Devin sent me]
 
