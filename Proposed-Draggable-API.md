@@ -13,19 +13,20 @@ On a somewhat higher level there is always the question with Framer how much inn
 ***
 
 #### Draggable
-- container `<frame>` (the old maxDragFrame)
+- bounds `<x:n, y:n width:n height:n>` (the old maxDragFrame)
 - horizontal `<bool>`
 - vertical `<bool>`
-- decelerating `<bool>`
-- deceleratingOptions `<{friction:n, tolerance:n}>`
-- bounces `<bool>`
-- bouncesOptions `<{friction:n, tension:n, tolerance:n}>`
+- momentum `<bool>`
+- momentumOptions `<{friction:n, tolerance:n}>`
+- bounce `<bool>`
+- bounceOptions `<{friction:n, tension:n, tolerance:n}>`
 - velocity `<x:n, y:n>` (readonly)
+- angle `<n>` (readonly)
 - speedX `<number>`
 - speedY `<number>`
-- updatePosition(`<{x:n, y:n}>`) (to override the actual setting with whatever)
-- directionalLock `<bool>`
-- directionalLockTreshold: `<{x:n, y:n}>`
+- updatePosition(`<{x:n, y:n, preserveVelocity: bool}>`) (to override the actual setting with whatever)
+- lockDirection `<bool>`
+- lockDirectionOptions: `<{thresholdX:n, thresholdY:n}>`
 
 #### Draggable Events:
 - DragStart `(event, layer)`
@@ -48,6 +49,8 @@ On a somewhat higher level there is always the question with Framer how much inn
 - scrollFrame `<{x:n, y:n, width:n, height:n}>`
 - scrollHorizontal `<bool>`
 - scrollVertical `<bool>`
+- speedX `<number>`
+- speedY `<number>`
 - delaysContentTouches `<bool>`
 - loadPreset(<"ios"|"android">)
 - scrollFrameForContentLayer(`<x:n, y:n>`) `<{x:n, y:n, width:n, height:n}>`
@@ -65,6 +68,15 @@ On a somewhat higher level there is always the question with Framer how much inn
 #### PagingComponent (extends ScrollComponent)
 - pagingOptions `<{friction:n, tension:n, tolerance:n}>`
 - pageToContentLayer() <Layer> (to override which layer to page to, by default closestContentLayer)
+- pages `[<layer>, <layer>]` (set an array of layers that you like to use as pages)
+- pageIndex(<layer>)
+- pageToNext()
+- pageToPrevious()
+- pageTo(<layer>)
+- previousPage `<layer>` (readonly)
+- nextPage `<layer>` (readonly)
+- currentPage `<layer>` (readonly)
+
 
 #### PagingComponent Events
 
