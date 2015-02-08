@@ -52,7 +52,7 @@ On a somewhat higher level there is always the question with Framer how much inn
 - speedX `<number>`
 - speedY `<number>`
 - delaysContentTouches `<bool>`
-- loadPreset(<"ios"|"android">)
+- loadPreset(`<"ios"|"android">`)
 - scrollFrameForContentLayer(`<x:n, y:n>`) `<{x:n, y:n, width:n, height:n}>`
 - closestContentLayer(`<x:n, y:n>`) `<Layer>`
 
@@ -69,7 +69,7 @@ On a somewhat higher level there is always the question with Framer how much inn
 - pagingOptions `<{friction:n, tension:n, tolerance:n}>`
 - pageToContentLayer() <Layer> (to override which layer to page to, by default closestContentLayer)
 - pages `[<layer>, <layer>]` (set an array of layers that you like to use as pages)
-- pageIndex(<layer>)
+- pageIndex(`<layer>`)
 - pageToNext()
 - pageToPrevious()
 - pageTo(<layer>)
