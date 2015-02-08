@@ -13,7 +13,7 @@ On a somewhat higher level there is always the question with Framer how much inn
 ***
 
 #### Draggable
-- bounds `<x:n, y:n width:n height:n>` (the old maxDragFrame)
+- constraints `<x:n, y:n width:n height:n>` (the old maxDragFrame)
 - horizontal `<bool>`
 - vertical `<bool>`
 - momentum `<bool>`
