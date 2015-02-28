@@ -16,6 +16,8 @@ On a somewhat higher level there is always the question with Framer how much inn
 - constraints `<x:n, y:n width:n height:n>` (the old maxDragFrame)
 - horizontal `<bool>`
 - vertical `<bool>`
+- overdrag `<bool>`
+- overdragScale `<number>`
 - momentum `<bool>`
 - momentumOptions `<{friction:n, tolerance:n}>`
 - bounce `<bool>`
@@ -24,7 +26,7 @@ On a somewhat higher level there is always the question with Framer how much inn
 - angle `<n>` (readonly)
 - speedX `<number>`
 - speedY `<number>`
-- updatePosition(`<{x:n, y:n, preserveVelocity: bool}>`) (to override the actual setting with whatever)
+- updatePosition(`<{x:n, y:n}>`) (to override the actual setting with whatever)
 - lockDirection `<bool>`
 - lockDirectionOptions: `<{thresholdX:n, thresholdY:n}>`
 
