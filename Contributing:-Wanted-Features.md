@@ -43,7 +43,7 @@ https://github.com/koenbok/Framer/issues/163
 
 ***
 
-#### Better DragView
+#### Better DragView [DONE]
 
 I would like to improve the current DragView (layer.draggable) to have a better api. Most notably a nicer way to 1) do resistance effects 2) override normal behaviour 3) limit the dragging area.
 
@@ -59,7 +59,7 @@ https://github.com/koenbok/Framer/issues/107
 
 ***
 
-#### Better ScrollView/PageView
+#### Better ScrollView/PageView [DONE]
 
 Currently Framer uses the native scrollview on a device, but it would be great to have one that has more features (like paging) and is completely customizable (momentum effect, bounce effect, etc.).
 
@@ -118,7 +118,7 @@ https://github.com/koenbok/Framer/issues/153
 
 ***
 
-#### CoffeeScript parsing for autocomplete
+#### CoffeeScript parsing for autocomplete [DONE]
 
 It would be great to have a smart autocomplete for CoffeeScript. The first step would be to interpret the code until a specific point, and be able to list every variable in the current scope and its type.
 
