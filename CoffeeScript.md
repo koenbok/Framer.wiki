@@ -6,7 +6,7 @@ CoffeeScript is worth learning because:
 
 - It has a cleaner and more readable syntax, so it's easier to learn
 - It helps you avoid the bad parts of Javascript
-- It helps you works quicker with smart shortcuts
+- It helps you work quicker with smart shortcuts
 
 ***
 
@@ -21,7 +21,7 @@ console.log "Hello", "World" # Output: Hello World
 
 #### Tabs
 
-CoffeeScript uses "significant whitespace". That means that tabs are used to define the structure of the language, instead of `{` and `}` like in Javascript. So if your tabs are not correct, your script will fail.
+CoffeeScript uses "significant whitespace". This means tabs are used to define the structure of the language, instead of `{` and `}` like in Javascript. So if your tabs are not correct, your script will fail.
 
 ```coffee
 if 1 + 1 == 2
@@ -33,7 +33,7 @@ console.log "hello" # This will fail (missing tab)
 
 #### Comments
 
-Comments is text that is not code. You use them to explain what happens in the code around it if it's not self evident from the code. Comments are prefixed with `#`.
+Comments are text that is not treated as code. Write comments explaining what happens in code when the code's purpose and/or actions are not self evident. Comments are prefixed with `#`.
 
 ```coffee
 # I am a comment
@@ -42,15 +42,15 @@ Comments is text that is not code. You use them to explain what happens in the c
 
 #### Variables
 
-A variable is a way to store something under a name. It's pretty simple:
+A variable stores and associates a value with a name. It's pretty simple:
 
 ```coffee
 myVariable = 1
 ```
 
-From this point on the variable myVariable contains 1. You can change this at any point just by assigning a new value. 
+From this point on myVariable contains 1. You can change this at any point just by assigning a different value to myVariable. This ability to vary a variable is why they're known as variables. 
 
-If you ask the value of a variable before it has one (defined) it returns a special value 'undefined'. If you get an error with undefined there is a big chance you are trying to use a variable that doesn't exist (yet).
+If you ask the value of a variable before it has a value (prior to being defined) it returns a special value 'undefined'. If you get an error with undefined there is a big chance you are trying to use a variable that doesn't exist (yet).
 
 ```coffee
 myUnexistingVariable # Returns 'undefined'
@@ -106,14 +106,14 @@ myStringD = "1px solid #FFFFFF"
 
 ***
 
-This is an **_array_**. Arrays contain an ordered set of values. The values can be any type. They can even be nested (array with arrays).
+This is an **_array_**. Arrays contain an ordered set of values. The values can be any type. They can even be nested (arrays within arrays).
 
 ```coffee
 myListA = [1, 2, 3, 4, 5] # Just numbers
 myListB = [1, "test", 22, [1, 2, 3]] # Mixed
 ```
 
-You can access any item in an array by it's number (it's called an index) which starts at 0
+You can access any item in an array via it's number (it's called an index position), these start at 0
 ```coffee
 myListA[0] # Output: 1
 myListA[4] # Output: 5
@@ -165,11 +165,11 @@ myObjectB["platform"] # Output: undefined
 
 #### Functions
 
-Functions are bits of executable code. It's pretty much the same thing as a function in mathematics. They take input and generate output. The part in between is just a description how to get from one to the other. When you 'run' a function for a specific set of inputs, programmers say you 'call' the function, and the input(s) are 'arguments'.
+Functions are bits of executable code. It's pretty much the same thing as a function in mathematics. They take input and generate output and/or modify the contents of variables. The part in between is just a description how to get from one to the other. When you 'run' a function for a specific set of inputs, programmers say you 'call' the function, and the input(s) given to the function to operate on are known as 'arguments'.
 
 Some examples of what you use functions for are:
-- Describe to do something, but use it later (when it gets called)
-- Wrap something you do multiple multiple times in a function so you can re-use it easily
+- Describe the doing of something, for use later (when it gets called)
+- Wrap something you do multiple times in a function so you can re-use it easily
 
 This is how you define a function (note it follows the standard way of defining variables)
 ```coffee
