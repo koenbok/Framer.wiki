@@ -11,6 +11,7 @@ We are about to release a new animation api.
 
 - [ ] General documentation
 - [ ] API documentation
+- [ ] Event documentation
 - [ ] Change (old/new) examples
 
 ===
@@ -133,6 +134,18 @@ layerA = new Layer()
 animation = new Animation(layer, {x: 500}, {curve: "spring"})
 animation.start()
 ```
+
+## Animation events
+
+An animation has three events:
+
+`Events.AnimationStart` → always gets called (if the animation starts)
+`Events.AnimationStop` → always gets called, ether when animation fully finishes or gets stopped half way
+`Events.AnimationEnd` → only gets called when the animation completely finishes
+
+This is nice because you can be sure stop always gets called. Also stop will always be called before end.
+
+State switching works the same way: `StateSwitchStart`, `StateSwitchStop`, `StateSwitchEnd`.
 
 
 ## Changes overview
