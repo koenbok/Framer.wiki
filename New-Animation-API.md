@@ -123,11 +123,11 @@ layer.onTap -> layer.stateCycle(["stateA", "stateB"])
 [todo]
 
 
-### `Animation(layer: Layer, properties: {}?, options: {}?)`
+### `new Animation(layer: Layer, properties: {}?, options: {}?)`
 
 The animation class explicitly creates an animation for a layer. This is the exact same as using `layer.animate()`, but it does not start the animation immediately, you explicitly have to call start.
 
-```
+```coffee
 layerA = new Layer()
 
 animation = new Animation(layer, {x: 500}, {curve: "spring"})
