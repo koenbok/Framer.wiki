@@ -139,9 +139,9 @@ animation.start()
 
 An animation has three events:
 
-`Events.AnimationStart` → always gets called (if the animation starts)
-`Events.AnimationStop` → always gets called, ether when animation fully finishes or gets stopped half way
-`Events.AnimationEnd` → only gets called when the animation completely finishes
+- `Events.AnimationStart` → always gets called (if the animation starts).
+- `Events.AnimationStop` → always gets called, ether when animation fully finishes or gets stopped half way.
+- `Events.AnimationEnd` → only gets called when the animation completely finishes.
 
 This is nice because you can be sure stop always gets called. Also stop will always be called before end.
 
