@@ -379,7 +379,7 @@ layer.states =
     right:
         x: Align.right
 
-layer.animateToNextState()
+layer.stateCycle()
 
 print layer.states.current.name # "left"
 print layer.stateNames # ["default", "left", "right"]
