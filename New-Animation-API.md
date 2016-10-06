@@ -86,7 +86,7 @@ The states object on a layer holds all the different states for a layer. They ca
 
 The properties of a state can be anything on a layer like `x`, `y`, etc. Properties that cannot be animated like `html` or `visible` can still be used but will not be animated. They will get set at the end of a transition.
 
-States can have a special `options` key to hold animation options like `curve`. They will be used whenever layers get animated to that state.
+States can have a special `animationOptions` key to hold animation options like `curve`. They will be used whenever layers get animated to that state.
 
 There are two special states: `current` and `previous`. They refer to the current and last state that a layer is in. Additionally, the have a `name` key so you can check the current state name with `layer.states.current.name`.
 
@@ -294,12 +294,12 @@ layer.animate "stateE",
 
 ```
 
-States can now also include optionsin the state itself. This is handy for declaring how to animate to a state as well. This has the exact same result as above.
+States can now also include animation options in the state itself. This is handy for declaring how to animate to a state as well. This has the exact same result as above.
 
 ```coffee
 layer.states.stateE =
     x: 200
-    options:
+    animationOptions:
     	curve: "ease-in"
     	
 layer.animate "stateE"
@@ -330,7 +330,7 @@ This means it can also be defined directly in a state itself:
 layer.states = 
    stateA:
      x: 100
-     options:
+     animationOptions:
          instant: true
 ```
 
