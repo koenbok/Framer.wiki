@@ -292,7 +292,7 @@ layer.states.states
 layer.stateNames
 ```
 
-## `layer.states.last`
+## `layer.states.last()`
 ```coffee
 # Before
 layer.states.last()
