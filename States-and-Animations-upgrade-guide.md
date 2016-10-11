@@ -1,8 +1,8 @@
-- [Introduction](#Introduction)
-- [States](#States)
-- [Animations](#Introduction)
-- [The `Animation` object](#The-Animation-object)
-- [Undocumented features](#Undocumented-features)
+- [Introduction](#introduction)
+- [States](#states)
+- [Animations](#animations)
+- [The `Animation` object](#the-Animation-object)
+- [Undocumented features](#undocumented-features)
 
 # Introduction
 
