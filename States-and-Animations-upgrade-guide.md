@@ -1,15 +1,22 @@
-# TL;DR
+- [Introduction](#Introduction)
+- [States](#States)
+- [Animations](#Introduction)
+- [The `Animation` object](#The-Animation-object)
+- [Undocumented features](#Undocumented-features)
 
-One breaking change:
+# Introduction
+
+The most imported part when upgrading an existing project to the new Framer Library is one breaking change that is introduced in the updated API:
 
 ```coffee
 # Before
 layer.states.current
+
 # After
 layer.states.current.name
 ```
 
-The rest of the documented API is fully backwards compatible, but shows a console log warning when you try to use it. There also were some [undocumented features](#undocumented-features) that have been removed.
+The rest of the documented API is fully backwards compatible, but shows a console log warning when you try to use it. There also were some [undocumented features](#undocumented-features) that have been removed in favor of the new API.
 
 # States
 
