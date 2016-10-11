@@ -9,7 +9,7 @@ layer.states.current
 layer.states.current.name
 ```
 
-The rest of the documented API is fully backwards compatible, but shows a console log warning when you try to use it. There also were some [undocumented features](https://github.com/koenbok/Framer/wiki/States-and--Animations-upgrade-guide#undocumented-features) that have been removed.
+The rest of the documented API is fully backwards compatible, but shows a console log warning when you try to use it. There also were some [undocumented features](#undocumented-features) that have been removed.
 
 # States
 
@@ -69,7 +69,7 @@ layer.states.switch "a"
 # After
 layer.animate "a"
 ```
-More on `layer.animate` in the [Animations](https://github.com/koenbok/Framer/wiki/States-and--Animations-upgrade-guide#animations) section
+More on `layer.animate` in the [Animations](#animations) section
 
 ### Without animation
 
@@ -278,7 +278,7 @@ layer.states.on Events.StateDidSwitch, ->
 layer.on Events.StateSwitchEnd, ->
   print "state switch ended"
 ```
-See the [Events](https://github.com/koenbok/Framer/wiki/States-and--Animations-upgrade-guide#events) section for the updated event names.
+See the [Events](#events) section for the updated event names.
 
 ## `layer.states.state`
 
