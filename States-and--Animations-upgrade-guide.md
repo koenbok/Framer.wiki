@@ -280,6 +280,16 @@ layer.on Events.StateSwitchEnd, ->
 ```
 See the [Events](https://github.com/koenbok/Framer/wiki/States-and--Animations-upgrade-guide#events) section for the updated event names.
 
+## `layer.states.state`
+
+```coffee
+# Before
+layer.states.state
+
+# After
+layer.states.current.name
+```
+
 ## `layer.states.stateNames`, `layer.states.all` and `layer.states.states`
 Has moved to property on layer:
 ```coffee
