@@ -103,6 +103,72 @@ layer.stateCycle("a","c")
 
 ### Events
 
+#### Using shorthands
+Before switching states
+```coffee
+# Before
+layer.onStateWillSwitch ->
+  print "state switch started"
+
+# After
+layer.onStateSwitchStart ->
+  print "state switch started"
+```
+
+After switching states
+```coffee
+# Before
+layer.onStateDidSwitch ->
+  print "switch ended"
+
+# After
+layer.onStateSwitchEnd ->
+  print "switch ended"
+```
+
+When state switching animation stopped
+```coffee
+# Before
+## Not available
+
+# After
+layer.onStateSwitchStop ->
+  print "switch animation stopped"
+```
+
+#### Using event names
+Before switching states
+```coffee
+# Before
+layer.on Events.StateWillSwitch, ->
+  print "state switch started"
+
+# After
+layer.on Events.StateSwitchStart, ->
+  print "state switch started"
+```
+
+After switching states
+```coffee
+# Before
+layer.on Events.StateDidSwitch, ->
+  print "switch ended"
+
+# After
+layer.on Events.StateSwitchEnd, ->
+  print "switch ended"
+```
+
+When state switching animation stopped
+```coffee
+# Before
+## Not available
+
+# After
+layer.on Events.StateSwitchStop, ->
+  print "switch animation stopped"
+```
+
 ### `stateNames`, `all` and `states`
 Has moved to property on layer:
 ```coffee
@@ -193,11 +259,27 @@ layerA.animate
 
 # The `Animation` object
 
-> TODO
+```coffee
+layer = new Layer
+properties = 
+  x: 100
+options = 
+  time: 0.5
+
+# Before: all in one argument
+animation = new Animation
+  time: 0.5
+  layer: layer 
+  properties: properties
+
+# After: three separate arguments
+animation = new Animation layer, properties, options
+```
+layer has become a required parameter of the Animation constructor.
 
 # Undocumented features that you might have been using and were removed
 
-### `animatingKeys`
+### `layer.states.animatingKeys()`
 Wasn't documented and used much, and will be removed:
 ```coffee
 # Before
@@ -206,3 +288,15 @@ layer.states.animatingKeys()
 # After
 ## Nothing. Removed.
 ```
+
+### `layer.states.on`
+Use event handlers on layer instead
+```coffee
+# Before
+layer.states.on Events.StateDidSwitch, ->
+  print "state switch ended"
+# After
+layer.on Events.StateSwitchEnd, ->
+  print "state switch ended"
+```
+See the Events section for the updated event names
