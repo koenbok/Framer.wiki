@@ -4,12 +4,12 @@ One breaking change:
 
 ```coffee
 # Before
-layer.states.current # or layer.states.state
-layer.states.previous
+layer.states.current
 # After
 layer.states.current.name
-layer.states.previews.name
 ```
+
+The rest of the documented API is fully backwards compatible, but shows a console log warning when you try to use it. There also were some [undocumented features]() that have been removed.
 
 # States
 
@@ -59,15 +59,6 @@ delete layer.states.a
 
 ## Switching
 Was a function on `layer.states`, is now a function on `layer`.
-### Without animation
-
-```coffee
-# Before
-layer.states.switchInstant "a"
-
-# After
-layer.stateSwitch "a"
-```
 
 ### With animation
 
@@ -79,6 +70,16 @@ layer.states.switch "a"
 layer.animate "a"
 ```
 More on `layer.animate` in the [Animations](https://github.com/koenbok/Framer/wiki/States---Animations-upgrade-guide#animations) section
+
+### Without animation
+
+```coffee
+# Before
+layer.states.switchInstant "a"
+
+# After
+layer.stateSwitch "a"
+```
 
 ## Cycling
 
@@ -169,27 +170,6 @@ layer.on Events.StateSwitchStop, ->
   print "switch animation stopped"
 ```
 
-### `stateNames`, `all` and `states`
-Has moved to property on layer:
-```coffee
-# Before
-layer.states.stateNames
-layer.states.all
-layer.states.states
-
-# After
-layer.stateNames
-```
-
-### `last`
-```coffee
-# Before
-layer.states.last()
-
-# After
-layer.animate "previous"
-```
-
 ### `animationOptions`
 Used to only influence state animations, is now a property on layer and influences all animations on a layer.
 
@@ -277,16 +257,17 @@ animation = new Animation layer, properties, options
 ```
 layer has become a required parameter of the Animation constructor.
 
-# Undocumented features that you might have been using and were removed
+# Undocumented features
 
-### `layer.states.animatingKeys()`
-Wasn't documented and used much, and will be removed:
+You might have been using these undocumented features, but they are now changed or removed.
+
+## `layer.states.previous`
+
 ```coffee
 # Before
-layer.states.animatingKeys()
-
+layer.states.previous
 # After
-## Nothing. Removed.
+layer.states.previous.name
 ```
 
 ### `layer.states.on`
@@ -299,4 +280,35 @@ layer.states.on Events.StateDidSwitch, ->
 layer.on Events.StateSwitchEnd, ->
   print "state switch ended"
 ```
-See the [Events](https://github.com/koenbok/Framer/wiki/States---Animations-upgrade-guide#events) section for the updated event names
+See the [Events](https://github.com/koenbok/Framer/wiki/States---Animations-upgrade-guide#events) section for the updated event names.
+
+### `stateNames`, `all` and `states`
+Has moved to property on layer:
+```coffee
+# Before
+layer.states.stateNames
+layer.states.all
+layer.states.states
+
+# After
+layer.stateNames
+```
+
+### `last`
+```coffee
+# Before
+layer.states.last()
+
+# After
+layer.animate "previous"
+```
+
+### `layer.states.animatingKeys()`
+Wasn't documented and used much, and will be removed:
+```coffee
+# Before
+layer.states.animatingKeys()
+
+# After
+## Nothing. Removed.
+```
