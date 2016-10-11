@@ -308,7 +308,7 @@ layer.stateNames
 layer.states.last()
 
 # After
-layer.animate layer.states.previous.name
+layer.animate "previous"
 ```
 
 ## `layer.states.animatingKeys()`
