@@ -100,11 +100,31 @@ layer.states.next("a","c")
 layer.stateCycle("a","c")
 ```
 
-## Misc
+## Animation options
+The `layer.states.animationOptions` object used to only influence state animations, but is now a property on layer and influences all animations on a layer.
 
-### Events
+```coffee
+# Before
+layer.states.animationOptions = 
+  time: 0.5
 
-#### Using shorthands
+# After
+layer.animationOptions =
+  time: 0.5
+```
+
+You can still add state specific animation options to a state:
+```coffee
+layer.states.a = 
+  x: 100
+  animationOptions:
+    time: 0.5
+```
+This will influence the animation _to_ that state.
+
+## Events
+
+### Using shorthands
 Before switching states
 ```coffee
 # Before
@@ -137,7 +157,7 @@ layer.onStateSwitchStop ->
   print "switch animation stopped"
 ```
 
-#### Using event names
+### Using event names
 Before switching states
 ```coffee
 # Before
@@ -169,28 +189,6 @@ When state switching animation stopped
 layer.on Events.StateSwitchStop, ->
   print "switch animation stopped"
 ```
-
-### `animationOptions`
-Used to only influence state animations, is now a property on layer and influences all animations on a layer.
-
-```coffee
-# Before
-layer.states.animationOptions = 
-  time: 0.5
-
-# After
-layer.animationOptions =
-  time: 0.5
-```
-
-You can still add state specific animation options to a state:
-```coffee
-layer.states.a = 
-  x: 100
-  animationOptions:
-    time: 0.5
-```
-This will influence the animation _to_ that state.
 
 # Animations
 
@@ -270,7 +268,7 @@ layer.states.previous
 layer.states.previous.name
 ```
 
-### `layer.states.on`
+## `layer.states.on`
 Use event handlers on layer instead
 ```coffee
 # Before
@@ -282,7 +280,7 @@ layer.on Events.StateSwitchEnd, ->
 ```
 See the [Events](https://github.com/koenbok/Framer/wiki/States---Animations-upgrade-guide#events) section for the updated event names.
 
-### `stateNames`, `all` and `states`
+## `layer.states.stateNames`, `layer.states.all` and `layer.states.states`
 Has moved to property on layer:
 ```coffee
 # Before
@@ -294,7 +292,7 @@ layer.states.states
 layer.stateNames
 ```
 
-### `last`
+## `layer.states.last`
 ```coffee
 # Before
 layer.states.last()
@@ -303,7 +301,7 @@ layer.states.last()
 layer.animate "previous"
 ```
 
-### `layer.states.animatingKeys()`
+## `layer.states.animatingKeys()`
 Wasn't documented and used much, and will be removed:
 ```coffee
 # Before
