@@ -21,7 +21,7 @@ API is backwards compatible, so what used to be functions on `layer.states` can'
 
 Single state:
 ```coffee
-#Before
+# Before
 layer.states.add "a",
   x: 100
 
@@ -50,7 +50,7 @@ layer.states =
 ## Removing
 Used to be a function, uses the a javascript operator [`delete`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/delete) now
 ```coffee
-#Before
+# Before
 layer.states.remove "a"
 
 # After
@@ -62,7 +62,7 @@ Was a function on `layer.states`, is now a function on `layer`.
 ### Without animation
 
 ```coffee
-#Before
+# Before
 layer.states.switchInstant "a"
 
 # After
@@ -72,7 +72,7 @@ layer.stateSwitch "a"
 ### With animation
 
 ```coffee
-#Before
+# Before
 layer.states.switch "a"
 
 # After
@@ -84,7 +84,7 @@ More on `layer.animate` in the Animation section
 
 ### Through all states
 ```coffee
-#Before
+# Before
 layer.states.next()
 
 # After
@@ -92,7 +92,7 @@ layer.stateCycle()
 ```
 ### Through specific states
 ```coffee
-#Before
+# Before
 layer.states.next("a","c")
 
 # After
@@ -106,7 +106,7 @@ layer.stateCycle("a","c")
 ### `stateNames`, `all` and `states`
 Has moved to property on layer:
 ```coffee
-#Before
+# Before
 layer.states.stateNames
 layer.states.all
 layer.states.states
@@ -117,7 +117,7 @@ layer.stateNames
 
 ### `last`
 ```coffee
-#Before
+# Before
 layer.states.last()
 
 # After
@@ -128,7 +128,7 @@ layer.animate "previous"
 Used to only influence state animations, is now a property on layer and influences all animations on a layer.
 
 ```coffee
-#Before
+# Before
 layer.states.animationOptions = 
   time: 0.5
 
@@ -150,7 +150,7 @@ This will influence the animation _to_ that state.
 
 ## Properties
 ```coffee
-#Before
+# Before
 layer.animate
   properties:
     x: 100
@@ -162,7 +162,7 @@ layer.animate
 
 ## States
 ```coffee
-#Before
+# Before
 layer.states.switch "a"
 
 # After
@@ -200,7 +200,7 @@ layerA.animate
 ### `animatingKeys`
 Wasn't documented and used much, and will be removed:
 ```coffee
-#Before
+# Before
 layer.states.animatingKeys()
 
 # After
