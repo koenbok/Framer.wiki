@@ -257,7 +257,7 @@ layer has become a required parameter of the Animation constructor.
 
 # Undocumented features
 
-You might have been using these undocumented features, but they are now changed or removed.
+You might have been using these undocumented features, but they are removed in favor of the new API.
 
 ## `layer.states.previous`
 
