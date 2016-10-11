@@ -78,7 +78,7 @@ layer.states.switch "a"
 # After
 layer.animate "a"
 ```
-More on `layer.animate` in the Animation section
+More on `layer.animate` in the [Animations](https://github.com/koenbok/Framer/wiki/States---Animations-upgrade-guide#animations) section
 
 ## Cycling
 
@@ -299,4 +299,4 @@ layer.states.on Events.StateDidSwitch, ->
 layer.on Events.StateSwitchEnd, ->
   print "state switch ended"
 ```
-See the Events section for the updated event names
+See the [Events](https://github.com/koenbok/Framer/wiki/States---Animations-upgrade-guide#events) section for the updated event names
