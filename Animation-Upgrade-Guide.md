@@ -310,7 +310,7 @@ layer.stateNames
 ```
 
 ### layer.states.last()
-The last method is no longer required as you can now easily switch to the previous state using [animate](#animate).
+The last method is no longer required as you can now easily animate to the previous state using the [animate function](#animate).
 ```coffee
 # Before
 layer.states.last()
