@@ -128,9 +128,7 @@ layer.states.stateA =
 
 ### Events
 
-Normal notation.
-
-Before switching states.
+Normal notation: Before switching states.
 ```coffee
 # Before
 layer.on Events.StateWillSwitch, ->
@@ -141,7 +139,7 @@ layer.on Events.StateSwitchStart, ->
   print "state switch started"
 ```
 
-After switching states.
+Normal notation: After switching states.
 ```coffee
 # Before
 layer.on Events.StateDidSwitch, ->
@@ -152,7 +150,7 @@ layer.on Events.StateSwitchEnd, ->
   print "switch ended"
 ```
 
-When state switching animation stopped.
+Normal notation: When state switching animation stopped.
 ```coffee
 # Before
 ## Not available
@@ -162,9 +160,7 @@ layer.on Events.StateSwitchStop, ->
   print "switch animation stopped"
 ```
 
-Shorter notation.
-
-Before switching states.
+Shorthand: Before switching states.
 ```coffee
 # Before
 layer.onStateWillSwitch ->
@@ -175,7 +171,7 @@ layer.onStateSwitchStart ->
   print "state switch started"
 ```
 
-After switching states.
+Shorthand: After switching states.
 ```coffee
 # Before
 layer.onStateDidSwitch ->
@@ -186,7 +182,7 @@ layer.onStateSwitchEnd ->
   print "switch ended"
 ```
 
-When state switching animation stopped.
+Shorthand: When state switching animation stopped.
 ```coffee
 # Before
 ## Not available
