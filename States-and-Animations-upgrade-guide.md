@@ -67,7 +67,7 @@ delete layer.states.a
 ### Switching
 Was a function on `layer.states`, is now a function on `layer`.
 
-### With animation
+With animation.
 
 ```coffee
 # Before
@@ -78,7 +78,7 @@ layer.animate "a"
 ```
 More on `layer.animate` in the [Animations](#animations) section
 
-### Without animation
+Without animation.
 
 ```coffee
 # Before
