@@ -50,6 +50,7 @@ layer.states =
     x: 100
   stateB:
     y: 200
+
 ```
 
 ### Removing
@@ -88,7 +89,7 @@ layer.stateSwitch "stateA"
 
 Allows you to easily cycle through the layer's states. This was previously achieved with `layer.states.next()`.
 
-Through all states
+Through all states.
 ```coffee
 # Before
 layer.states.next()
@@ -99,10 +100,10 @@ layer.stateCycle()
 Through specific states.
 ```coffee
 # Before
-layer.states.next("stateA","stateB")
+layer.states.next("stateA", "stateB")
 
 # After
-layer.stateCycle("stateA","stateB")
+layer.stateCycle("stateA", "stateB")
 ```
 
 ### Animation options
@@ -118,7 +119,7 @@ layer.animationOptions =
   time: 0.5
 ```
 
-You can still add state specific animation options to a state. They will influence the animation towards the state.
+You can now also add specific animation options to a state. They will influence the animation towards the state.
 ```coffee
 layer.states.stateA = 
   x: 100
@@ -295,7 +296,7 @@ layer.states.current.name
 ```
 
 ### layer.states.stateNames
-Became a property on the layer.
+Has moved to property on layer.
 ```coffee
 # Before
 layer.states.stateNames
@@ -307,7 +308,6 @@ layer.stateNames
 ```
 
 ### layer.states.last()
-Animating to the previous state can now easily be done with [animate](#animate).
 ```coffee
 # Before
 layer.states.last()
@@ -317,7 +317,7 @@ layer.animate "previous"
 ```
 
 ### layer.states.animatingKeys()
-Wasn't documented and used much. This has been removed.
+Wasn't documented and used much, and will be removed.
 ```coffee
 # Before
 layer.states.animatingKeys()
