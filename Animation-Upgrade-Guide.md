@@ -20,13 +20,11 @@ The rest of the documented API is fully backwards compatible, but shows a consol
 
 # States
 
-Properties of a state weren't exposed before, now they are through the `layer.states` object. Can also be modified after state creation.
-
-API is backwards compatible, so what used to be functions on `layer.states` can't be used as state names now.
+The state properties weren't exposed before. Now they are through the `layer.states` object.
 
 ### Adding
 
-Single state:
+Adding a single state.
 ```coffee
 # Before
 layer.states.add "stateA",
@@ -37,7 +35,7 @@ layer.states.stateA =
   x: 100
 ```
 
-Multiple states:
+Adding multiple states.
 ```coffee
 # Before
 layer.states.add
@@ -55,7 +53,7 @@ layer.states =
 ```
 
 ### Removing
-Used to be a function, uses the a javascript operator [`delete`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/delete) now
+Used to be a function, but now uses JavaScript's [`delete`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/delete) operator.
 ```coffee
 # Before
 layer.states.remove "stateA"
@@ -65,9 +63,9 @@ delete layer.states.stateA
 ```
 
 ### Switching
-Was a function on `layer.states`, is now a function on `layer`.
+Used to be a function on `layer.states`, is now a function on `layer`.
 
-With animation.
+Switch with an animation. (More on `layer.animate` in the [Animate](#animate) section)
 
 ```coffee
 # Before
@@ -76,9 +74,8 @@ layer.states.switch "stateA"
 # After
 layer.animate "stateA"
 ```
-More on `layer.animate` in the [Animations](#animations) section
 
-Without animation.
+Switch without an animation.
 
 ```coffee
 # Before
@@ -90,6 +87,8 @@ layer.stateSwitch "stateA"
 
 ### Cycling
 
+Allows you to easily cycle through the layer's states. This was previously achieved with `layer.states.next()`.
+
 Through all states
 ```coffee
 # Before
@@ -98,7 +97,7 @@ layer.states.next()
 # After
 layer.stateCycle()
 ```
-Through specific states
+Through specific states.
 ```coffee
 # Before
 layer.states.next("stateA","stateB")
@@ -120,20 +119,19 @@ layer.animationOptions =
   time: 0.5
 ```
 
-You can still add state specific animation options to a state:
+You can still add state specific animation options to a state. They will influence the animation towards the state.
 ```coffee
 layer.states.stateA = 
   x: 100
   animationOptions:
     time: 0.5
 ```
-This will influence the animation _to_ that state.
 
 ### Events
 
 ###### Normal notation
 
-Before switching states
+Before switching states.
 ```coffee
 # Before
 layer.on Events.StateWillSwitch, ->
@@ -144,7 +142,7 @@ layer.on Events.StateSwitchStart, ->
   print "state switch started"
 ```
 
-After switching states
+After switching states.
 ```coffee
 # Before
 layer.on Events.StateDidSwitch, ->
@@ -155,7 +153,7 @@ layer.on Events.StateSwitchEnd, ->
   print "switch ended"
 ```
 
-When state switching animation stopped
+When state switching animation stopped.
 ```coffee
 # Before
 ## Not available
@@ -167,7 +165,7 @@ layer.on Events.StateSwitchStop, ->
 
 ###### Shorter notation
 
-Before switching states
+Before switching states.
 ```coffee
 # Before
 layer.onStateWillSwitch ->
@@ -178,7 +176,7 @@ layer.onStateSwitchStart ->
   print "state switch started"
 ```
 
-After switching states
+After switching states.
 ```coffee
 # Before
 layer.onStateDidSwitch ->
@@ -189,7 +187,7 @@ layer.onStateSwitchEnd ->
   print "switch ended"
 ```
 
-When state switching animation stopped
+When state switching animation stopped.
 ```coffee
 # Before
 ## Not available
@@ -223,7 +221,7 @@ layer.animate "a"
 ```
 
 ### Animation options
-Every function that starts an animation takes an animation options object as last argument:
+Every function that starts an animation takes an animation options object as last argument.
 ```coffee
 # After
 layerA.animate x: 100,
@@ -235,7 +233,7 @@ layerA.animate "a",
 layerA.stateCycle "a", "b",
   curve: "spring"
 ```
-For animating properties, you can also add a `options` key:
+For animating properties, you can also add a `options` key.
 ```coffee
 # After
 layerA.animate 
@@ -245,6 +243,8 @@ layerA.animate
 ```
 
 # Animation
+
+Layer has become a required parameter of the Animation constructor.
 
 ```coffee
 # Before
@@ -260,11 +260,10 @@ animation = new Animation layerA,
   options:
     time: 0.5
 ```
-layer has become a required parameter of the Animation constructor.
 
 # Undocumented
 
-You might have been using these undocumented features, but they are removed in favor of the new API.
+You might have been using some of these undocumented features. They have been removed in favour of the new API.
 
 ### `layer.states.previous`
 
