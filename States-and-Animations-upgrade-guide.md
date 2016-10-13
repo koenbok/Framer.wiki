@@ -1,5 +1,6 @@
 - [Introduction](#introduction)
 - [States](#states)
+- [Events](#events)
 - [Animate](#animation)
 - [Animation](#the-animation-object)
 - [Undocumented](#undocumented)
@@ -24,7 +25,7 @@ Properties of a state weren't exposed before, now they are through the `layer.st
 
 API is backwards compatible, so what used to be functions on `layer.states` can't be used as state names now.
 
-## Adding
+### Adding
 
 Single state:
 ```coffee
@@ -54,7 +55,7 @@ layer.states =
     y: 200
 ```
 
-## Removing
+### Removing
 Used to be a function, uses the a javascript operator [`delete`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/delete) now
 ```coffee
 # Before
@@ -88,9 +89,9 @@ layer.states.switchInstant "a"
 layer.stateSwitch "a"
 ```
 
-## Cycling
+### Cycling
 
-### Through all states
+Through all states
 ```coffee
 # Before
 layer.states.next()
@@ -98,7 +99,7 @@ layer.states.next()
 # After
 layer.stateCycle()
 ```
-### Through specific states
+Through specific states
 ```coffee
 # Before
 layer.states.next("a","c")
@@ -107,7 +108,7 @@ layer.states.next("a","c")
 layer.stateCycle("a","c")
 ```
 
-## Animation options
+### Animation options
 The `layer.states.animationOptions` object used to only influence state animations, but is now a property on layer and influences all animations on a layer.
 
 ```coffee
@@ -129,7 +130,7 @@ layer.states.a =
 ```
 This will influence the animation _to_ that state.
 
-## Events
+# Events
 
 ### Using shorthands
 Before switching states
@@ -199,7 +200,7 @@ layer.on Events.StateSwitchStop, ->
 
 # Animations
 
-## Properties
+### Properties
 ```coffee
 # Before
 layer.animate
@@ -211,7 +212,7 @@ layer.animate
   x: 100
 ```
 
-## States
+### States
 ```coffee
 # Before
 layer.states.switch "a"
@@ -220,7 +221,7 @@ layer.states.switch "a"
 layer.animate "a"
 ```
 
-## Animation options
+### Animation options
 Every function that starts an animation takes an animation options object as last argument:
 ```coffee
 # After
@@ -262,11 +263,11 @@ animation = new Animation layer, properties, options
 ```
 layer has become a required parameter of the Animation constructor.
 
-# Undocumented features
+# Undocumented
 
 You might have been using these undocumented features, but they are removed in favor of the new API.
 
-## `layer.states.previous`
+### `layer.states.previous`
 
 ```coffee
 # Before
@@ -275,7 +276,7 @@ layer.states.previous
 layer.states.previous.name
 ```
 
-## `layer.states.on`
+### `layer.states.on`
 Use event handlers on layer instead
 ```coffee
 # Before
@@ -287,7 +288,7 @@ layer.on Events.StateSwitchEnd, ->
 ```
 See the [Events](#events) section for the updated event names.
 
-## `layer.states.state`
+### `layer.states.state`
 
 ```coffee
 # Before
@@ -297,7 +298,7 @@ layer.states.state
 layer.states.current.name
 ```
 
-## `layer.states.stateNames`, `layer.states.all` and `layer.states.states`
+### `layer.states.stateNames`, `layer.states.all` and `layer.states.states`
 Has moved to property on layer:
 ```coffee
 # Before
@@ -309,7 +310,7 @@ layer.states.states
 layer.stateNames
 ```
 
-## `layer.states.last()`
+### `layer.states.last()`
 ```coffee
 # Before
 layer.states.last()
@@ -318,7 +319,7 @@ layer.states.last()
 layer.animate "previous"
 ```
 
-## `layer.states.animatingKeys()`
+### `layer.states.animatingKeys()`
 Wasn't documented and used much, and will be removed:
 ```coffee
 # Before
