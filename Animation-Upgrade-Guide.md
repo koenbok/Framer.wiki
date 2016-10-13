@@ -246,7 +246,7 @@ layerA.animate
 
 # Animation
 
-Layer has become a required parameter of the Animation object's constructor.
+Layer has become a required parameter of the Animation object's constructor. The properties have also moved to the top level of the Animation object instead of the properties key. Because of this the animation options have moved to the options key.
 
 ```coffee
 # Before
