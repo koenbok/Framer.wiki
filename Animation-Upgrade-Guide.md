@@ -292,7 +292,7 @@ layer.states.current.name
 ```
 
 ### layer.states.stateNames
-Has moved to property on layer:
+Has moved to property on layer.
 ```coffee
 # Before
 layer.states.stateNames
