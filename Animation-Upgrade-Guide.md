@@ -270,7 +270,7 @@ layer.states.previous.name
 ```
 
 ### layer.states.on
-Use event handlers on layer instead
+Use event handlers on layer instead. See the [Events](#events) section for the updated event names.
 ```coffee
 # Before
 layer.states.on Events.StateDidSwitch, ->
@@ -279,7 +279,6 @@ layer.states.on Events.StateDidSwitch, ->
 layer.on Events.StateSwitchEnd, ->
   print "state switch ended"
 ```
-See the [Events](#events) section for the updated event names.
 
 ### layer.states.state
 
