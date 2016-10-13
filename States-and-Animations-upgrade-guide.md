@@ -1,7 +1,7 @@
 - [Introduction](#introduction)
 - [States](#states)
 - [Animate](#animation)
-- [Animation](#the-animation-object)
+- [Animation](#animation)
 - [Undocumented](#undocumented)
 
 # Introduction
@@ -199,7 +199,7 @@ layer.onStateSwitchStop ->
   print "switch animation stopped"
 ```
 
-# Animations
+# Animate
 
 ### Properties
 ```coffee
@@ -244,7 +244,7 @@ layerA.animate
     curve: "spring"
 ```
 
-# The `Animation` object
+# Animation
 
 ```coffee
 layer = new Layer
