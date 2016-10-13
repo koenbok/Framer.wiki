@@ -196,7 +196,7 @@ layer.onStateSwitchStop ->
 # Animate
 
 ### Properties
-The animation object has changed and so has animate. You can now set properties directly on the animation instead of using the property keyword.
+The animation object has changed and so has animate. You can now set properties directly on the animation instead of using the properties keyword.
 ```coffee
 # Before
 layer.animate
@@ -209,7 +209,7 @@ layer.animate
 ```
 
 ### States
-Instead of animating between states by using switch you can now use the animate function on a layer.
+Instead of animating between states by using switch you can now use the `animate` function on a layer.
 ```coffee
 # Before
 layer.states.switch "a"
@@ -258,8 +258,7 @@ animation = new Animation
 
 # After
 animation = new Animation layerA,
-  x: 100
-  options:
+  x: 100,
     time: 0.5
 ```
 
