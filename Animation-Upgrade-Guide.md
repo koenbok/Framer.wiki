@@ -247,20 +247,18 @@ layerA.animate
 # Animation
 
 ```coffee
-layer = new Layer
-properties = 
-  x: 100
-options = 
-  time: 0.5
-
-# Before: all in one argument
+# Before
 animation = new Animation
   time: 0.5
-  layer: layer 
-  properties: properties
+  layer: layerA 
+  properties:
+    x: 100
 
-# After: three separate arguments
-animation = new Animation layer, properties, options
+# After
+animation = new Animation layerA,
+  x: 100
+  options:
+    time: 0.5
 ```
 layer has become a required parameter of the Animation constructor.
 
@@ -327,5 +325,5 @@ Wasn't documented and used much, and will be removed:
 layer.states.animatingKeys()
 
 # After
-## Nothing. Removed.
+# Removed.
 ```
