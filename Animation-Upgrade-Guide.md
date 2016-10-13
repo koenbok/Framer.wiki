@@ -29,11 +29,11 @@ API is backwards compatible, so what used to be functions on `layer.states` can'
 Single state:
 ```coffee
 # Before
-layer.states.add "a",
+layer.states.add "stateA",
   x: 100
 
 # After
-layer.states.a =
+layer.states.stateA =
   x: 100
 ```
 
@@ -41,16 +41,16 @@ Multiple states:
 ```coffee
 # Before
 layer.states.add
-  a:
+  stateA:
     x: 100
-  b:
+  stateB:
     y: 200
 
 # After
 layer.states =
-  a:
+  stateA:
     x: 100
-  b:
+  stateB:
     y: 200
 ```
 
@@ -58,10 +58,10 @@ layer.states =
 Used to be a function, uses the a javascript operator [`delete`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/delete) now
 ```coffee
 # Before
-layer.states.remove "a"
+layer.states.remove "stateA"
 
 # After
-delete layer.states.a
+delete layer.states.stateA
 ```
 
 ### Switching
@@ -71,10 +71,10 @@ With animation.
 
 ```coffee
 # Before
-layer.states.switch "a"
+layer.states.switch "stateA"
 
 # After
-layer.animate "a"
+layer.animate "stateA"
 ```
 More on `layer.animate` in the [Animations](#animations) section
 
@@ -82,10 +82,10 @@ Without animation.
 
 ```coffee
 # Before
-layer.states.switchInstant "a"
+layer.states.switchInstant "stateA"
 
 # After
-layer.stateSwitch "a"
+layer.stateSwitch "stateA"
 ```
 
 ### Cycling
@@ -101,10 +101,10 @@ layer.stateCycle()
 Through specific states
 ```coffee
 # Before
-layer.states.next("a","c")
+layer.states.next("stateA","stateB")
 
 # After
-layer.stateCycle("a","c")
+layer.stateCycle("stateA","stateB")
 ```
 
 ### Animation options
@@ -122,7 +122,7 @@ layer.animationOptions =
 
 You can still add state specific animation options to a state:
 ```coffee
-layer.states.a = 
+layer.states.stateA = 
   x: 100
   animationOptions:
     time: 0.5
