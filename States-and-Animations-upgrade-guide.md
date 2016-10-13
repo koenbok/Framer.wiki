@@ -64,7 +64,7 @@ layer.states.remove "a"
 delete layer.states.a
 ```
 
-## Switching
+### Switching
 Was a function on `layer.states`, is now a function on `layer`.
 
 ### With animation
