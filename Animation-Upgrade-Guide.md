@@ -313,7 +313,7 @@ layer.animate "previous"
 ```
 
 ### layer.states.animatingKeys()
-Wasn't documented and used much, and will be removed:
+Wasn't documented and used much, and will be removed.
 ```coffee
 # Before
 layer.states.animatingKeys()
