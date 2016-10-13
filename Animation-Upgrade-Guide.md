@@ -6,7 +6,7 @@
 
 # Introduction
 
-The most imported part when upgrading an existing project to the new Framer Library is one breaking change that is introduced in the updated API:
+The most imported part when upgrading an existing project to the new Framer Library is one breaking change that is introduced in the updated API. Namely that `layer.states.current` now returns a State object instead of a string.
 
 ```coffee
 # Before
