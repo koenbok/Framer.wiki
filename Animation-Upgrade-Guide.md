@@ -239,7 +239,7 @@ layerA.animate
 
 # Animation
 
-Layer has become a required parameter of the Animation constructor.
+Layer has become a required parameter of the Animation object's constructor.
 
 ```coffee
 # Before
