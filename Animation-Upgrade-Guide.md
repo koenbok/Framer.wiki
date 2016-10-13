@@ -63,7 +63,7 @@ delete layer.states.stateA
 ```
 
 ### Switching
-Used to be a function on `layer.states` and is now a function on `layer`. There also used to be animations by default but this now happens instantly. You can use the layer's [animate function](#animate) to switch with an animation.
+Used to be a function on `layer.states` and is now a function on `layer`. There used to be animations by default, but this now happens instantly. You can use the layer's [animate function](#animate) to switch with an animation.
 
 Switch with an animation.
 ```coffee
