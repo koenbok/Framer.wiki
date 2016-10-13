@@ -228,7 +228,7 @@ layerA.animate "a",
 layerA.stateCycle "a", "b",
   curve: "spring"
 ```
-For animating properties, you can also add a `options` key.
+For animating properties, you can also add an `options` key.
 ```coffee
 # After
 layerA.animate 
