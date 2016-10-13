@@ -160,7 +160,7 @@ layer.on Events.StateSwitchStop, ->
   print "switch animation stopped"
 ```
 
-Shorthand: Before switching states.
+Shortcut: Before switching states.
 ```coffee
 # Before
 layer.onStateWillSwitch ->
@@ -171,7 +171,7 @@ layer.onStateSwitchStart ->
   print "state switch started"
 ```
 
-Shorthand: After switching states.
+Shortcut: After switching states.
 ```coffee
 # Before
 layer.onStateDidSwitch ->
@@ -182,7 +182,7 @@ layer.onStateSwitchEnd ->
   print "switch ended"
 ```
 
-Shorthand: When state switching animation stopped.
+Shortcut: When state switching animation stopped.
 ```coffee
 # Before
 ## Not available
