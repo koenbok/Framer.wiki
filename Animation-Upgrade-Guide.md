@@ -258,7 +258,8 @@ animation = new Animation
 
 # After
 animation = new Animation layerA,
-  x: 100,
+  x: 100
+  options:
     time: 0.5
 ```
 
