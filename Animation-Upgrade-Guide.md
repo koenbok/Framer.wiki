@@ -265,7 +265,7 @@ animation = new Animation layerA,
 
 You might have been using some of these undocumented features. They have been removed in favour of the new API.
 
-### `layer.states.previous`
+### layer.states.previous
 
 ```coffee
 # Before
@@ -274,7 +274,7 @@ layer.states.previous
 layer.states.previous.name
 ```
 
-### `layer.states.on`
+### layer.states.on
 Use event handlers on layer instead
 ```coffee
 # Before
@@ -286,7 +286,7 @@ layer.on Events.StateSwitchEnd, ->
 ```
 See the [Events](#events) section for the updated event names.
 
-### `layer.states.state`
+### layer.states.state
 
 ```coffee
 # Before
@@ -296,7 +296,7 @@ layer.states.state
 layer.states.current.name
 ```
 
-### `layer.states.stateNames`
+### layer.states.stateNames
 Has moved to property on layer:
 ```coffee
 # Before
@@ -308,7 +308,7 @@ layer.states.states
 layer.stateNames
 ```
 
-### `layer.states.last()`
+### layer.states.last()
 ```coffee
 # Before
 layer.states.last()
@@ -317,7 +317,7 @@ layer.states.last()
 layer.animate "previous"
 ```
 
-### `layer.states.animatingKeys()`
+### layer.states.animatingKeys()
 Wasn't documented and used much, and will be removed:
 ```coffee
 # Before
