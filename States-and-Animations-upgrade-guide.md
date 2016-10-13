@@ -1,6 +1,6 @@
 - [Introduction](#introduction)
 - [States](#states)
-- [Animate](#animation)
+- [Animate](#animate)
 - [Animation](#animation)
 - [Undocumented](#undocumented)
 
