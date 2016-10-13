@@ -219,14 +219,18 @@ layer.animate "a"
 Every function that starts an animation takes an animation options object as last argument.
 ```coffee
 # After
-layerA.animate x: 100,
-  curve: "spring"
+layerA.animate 
+  x: 100
+  options:
+    curve: "spring"
 
 layerA.animate "a",
-  curve: "spring"
+  options:
+    curve: "spring"
 
 layerA.stateCycle "a", "b",
-  curve: "spring"
+  options:
+    curve: "spring"
 ```
 For animating properties, you can also add an `options` key.
 ```coffee
