@@ -129,7 +129,7 @@ layer.states.stateA =
 
 ### Events
 
-###### Normal notation
+Normal notation.
 
 Before switching states.
 ```coffee
@@ -163,7 +163,7 @@ layer.on Events.StateSwitchStop, ->
   print "switch animation stopped"
 ```
 
-###### Shorter notation
+Shorter notation.
 
 Before switching states.
 ```coffee
