@@ -1,6 +1,5 @@
 - [Introduction](#introduction)
 - [States](#states)
-- [Events](#events)
 - [Animate](#animation)
 - [Animation](#the-animation-object)
 - [Undocumented](#undocumented)
@@ -130,42 +129,10 @@ layer.states.a =
 ```
 This will influence the animation _to_ that state.
 
-# Events
+### Events
 
-### Using shorthands
-Before switching states
-```coffee
-# Before
-layer.onStateWillSwitch ->
-  print "state switch started"
+###### Normal notation
 
-# After
-layer.onStateSwitchStart ->
-  print "state switch started"
-```
-
-After switching states
-```coffee
-# Before
-layer.onStateDidSwitch ->
-  print "switch ended"
-
-# After
-layer.onStateSwitchEnd ->
-  print "switch ended"
-```
-
-When state switching animation stopped
-```coffee
-# Before
-## Not available
-
-# After
-layer.onStateSwitchStop ->
-  print "switch animation stopped"
-```
-
-### Using event names
 Before switching states
 ```coffee
 # Before
@@ -195,6 +162,40 @@ When state switching animation stopped
 
 # After
 layer.on Events.StateSwitchStop, ->
+  print "switch animation stopped"
+```
+
+###### Shorter notation
+
+Before switching states
+```coffee
+# Before
+layer.onStateWillSwitch ->
+  print "state switch started"
+
+# After
+layer.onStateSwitchStart ->
+  print "state switch started"
+```
+
+After switching states
+```coffee
+# Before
+layer.onStateDidSwitch ->
+  print "switch ended"
+
+# After
+layer.onStateSwitchEnd ->
+  print "switch ended"
+```
+
+When state switching animation stopped
+```coffee
+# Before
+## Not available
+
+# After
+layer.onStateSwitchStop ->
   print "switch animation stopped"
 ```
 
