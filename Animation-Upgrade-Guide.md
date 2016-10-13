@@ -196,6 +196,7 @@ layer.onStateSwitchStop ->
 # Animate
 
 ### Properties
+The animation object has changed and so has animate. You can now set properties directly on the animation instead of using the property keyword.
 ```coffee
 # Before
 layer.animate
@@ -208,6 +209,7 @@ layer.animate
 ```
 
 ### States
+Instead of animating between states by using switch you can now use the animate function on a layer.
 ```coffee
 # Before
 layer.states.switch "a"
@@ -266,7 +268,7 @@ animation = new Animation layerA,
 You might have been using some of these undocumented features. They have been removed in favour of the new API.
 
 ### layer.states.previous
-
+Used to return the name of the previous state and now returns the state object. Easily get the name by calling the name property.
 ```coffee
 # Before
 layer.states.previous
@@ -275,7 +277,7 @@ layer.states.previous.name
 ```
 
 ### layer.states.on
-Use event handlers on layer instead. See the [Events](#events) section for the updated event names.
+Use event handlers on layer instead of states. See the [Events](#events) section for the updated event names.
 ```coffee
 # Before
 layer.states.on Events.StateDidSwitch, ->
@@ -286,7 +288,7 @@ layer.on Events.StateSwitchEnd, ->
 ```
 
 ### layer.states.state
-
+Returned the state name. This can now be done by calling name on states. 
 ```coffee
 # Before
 layer.states.state
