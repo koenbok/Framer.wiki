@@ -295,7 +295,7 @@ layer.states.current.name
 ```
 
 ### layer.states.stateNames
-Has moved to property on layer.
+Became a property on the layer.
 ```coffee
 # Before
 layer.states.stateNames
@@ -307,6 +307,7 @@ layer.stateNames
 ```
 
 ### layer.states.last()
+Animating to the previous state can now easily be done with [animate](#animate).
 ```coffee
 # Before
 layer.states.last()
@@ -316,7 +317,7 @@ layer.animate "previous"
 ```
 
 ### layer.states.animatingKeys()
-Wasn't documented and used much, and will be removed.
+Wasn't documented and used much. This has been removed.
 ```coffee
 # Before
 layer.states.animatingKeys()
