@@ -57,7 +57,7 @@ When working with coordinates on native mouse events, they are always relative t
 
 ### Layout Constraints
 
-Framer supports layout constraints set in the design tab, but there is no no way to customize them in code as yet. If you resize the parents of any of the layers, the children will automatically layout according to the rules in the design tab.
+Framer supports layout constraints set in the design tab, but there is no no way to customize them in code as of yet. If you resize the parents of any of the layers, the children will automatically layout according to the rules in the design tab.
  
 If you set x, y, width, height or change the layer parent  in code it will break the constraints and remove them entirely. The same is true is you animate these properties.
 
