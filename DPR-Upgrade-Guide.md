@@ -28,7 +28,7 @@ We added a handy utility to help you with this. It takes a set of layers and cor
 
 We updated the border model so that adding a border will never influence the positioning of the layer or any of its children. This avoids unexpected layout results.
 
-![](https://d2ppvlu71ri8gs.cloudfront.net/items/1g441N0r2j3B1y0W0d3k/Group.jpg?v=d3f0d8cf)
+![](https://d2ppvlu71ri8gs.cloudfront.net/items/0H2h1C1V3o2T3A300X40/Group%202.jpg?v=7b15676e)
 
 *With the old behavior a border would push the children inside, even though their x and y would be 0, 0. The new border behaviour never influences positioning.*
 
